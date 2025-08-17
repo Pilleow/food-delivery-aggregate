@@ -1,0 +1,253 @@
+body {
+    font-family: arial;
+    margin: 0;
+    background: #fafafa;
+    color: #222;
+    background-image: url("https://glovoapp.com/images/svg/bckg-pattern.svg");
+    background-repeat: repeat;
+    background-size: 30%;
+    animation: bg-scroll 300s linear infinite;
+    backdrop-filter: brightness(110%) sepia(5%) hue-rotate(-15deg) saturate(650%);
+    min-height: 100vh !important;
+    height: 100%;
+}
+
+@keyframes bg-scroll {
+  from { background-position: 0 0; }
+  to   { background-position: 100vw -100vw; }
+}
+
+#navbar h1 {
+    text-wrap: nowrap;
+    padding-right: 30px;
+}
+
+#navbar {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+#navbarApikey {
+    display:flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#navbar h1 { margin: 0; }
+#navbar .subtitle {
+  margin-top: 6px;
+  font-size: 90%;
+  color: #666;
+}
+
+.apikey {
+  display: inline-flex;
+  align-items: center;
+  color: #FB5607;
+}
+.apikey svg {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+    padding-right: 10px;
+}
+.apikey svg, .apikey svg * {
+  pointer-events: none;
+}
+
+
+a {
+    text-decoration: none;
+    text-underline: none;
+    color: black;
+    padding: 20px 5px 20px 0;
+}
+
+a:hover {
+    border-right: 5px solid #FFBE0B;
+    padding-right: 0;
+    background-color: #f9f9f9;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+#stores {
+    display: grid;
+    max-width: 1400px;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    margin: 0 auto;
+    gap: 16px;
+    padding: 16px;
+}
+
+#status {
+    color: #FB5607;
+    padding: 0 15px 0 15px;
+    text-wrap: nowrap
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 10px 0 #00000044;
+}
+
+.card header {
+    display: flex;
+    gap: 10px;
+    padding: 7px 7px 7px 27px;
+    align-items: center;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    z-index: 100;
+}
+
+.card img.logo {
+    width: 100px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card div.storeinfo {
+    max-width: calc(100% - 110px);
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 110%;
+}
+
+.badge {
+    font-size: 90%;
+    color: #666;
+}
+
+.premium_subscription_only {
+    font-size: 90%;
+    padding-left: 20px;
+    color: #8338EC;
+}
+
+.list {
+    padding: 12px;
+    display: grid;
+    gap: 0;
+}
+
+.item {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 12px;
+}
+
+.item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+
+.item .name {
+    font-weight: bold;
+    font-size: 110%;
+    color: #FB5607;
+    text-decoration: none;
+    text-underline: none;
+}
+
+.item .desc {
+    font-weight: normal;
+    padding: 10px 0 20px 0;
+    font-size: 90%;
+    opacity: 0.7;
+}
+
+.item .price {
+    font-size: 110%;
+    font-weight: bold;
+}
+
+.item .orig {
+    text-decoration: line-through;
+    color: #FF006E;
+    font-size: 90%;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+}
+
+header input#searchInput {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 150%;
+    width: 100%;
+  color: #FB5607;
+}
+
+header input#apiKeyInput {
+    padding: 6px 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    min-width: 100px;
+  color: #FB5607;
+}
+
+header button {
+    border: 0;
+    color: white;
+    background: #FB5607;
+    font-weight: bold;
+    padding: 18px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.1s ease-out;
+}
+
+header button:hover {
+    opacity: 0.7;
+}
+
+.list.override-pyszne div.item {
+    display: block;
+}
+
+.list.override-pyszne .desc {
+    display: none;
+}
+
+.list.override-pyszne a {
+    padding: 15px 5px 15px 5px;
+}

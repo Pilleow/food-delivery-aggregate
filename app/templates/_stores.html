@@ -1,0 +1,11 @@
+{% if not stores %}
+  <p class="muted">Brak danych.</p>
+{% else %}
+  {% for s in stores %}
+    {% if s.provider == "pyszne" %}
+      {% include "_store_card_pyszne.html" %}
+    {% else %}
+      {% include "_store_card_glovo.html" %}
+    {% endif %}
+  {% endfor %}
+{% endif %}

@@ -1,0 +1,33 @@
+<div class="card">
+  <header>
+    <img class="logo" src="{{ s.img or 'https://glovoapp.com/images/svg/bckg-pattern.svg' }}" alt="{{ s.name }}">
+    <div class="storeinfo">
+      <h3>{{ s.name }}</h3>
+      <div class="badge">{{ s.tag or '' }}</div>
+    </div>
+  </header>
+
+  <div class="list override-pyszne">
+    {% for p in s.promotions or [] %}
+      <a href="{{ s.url }}">
+        <div class="item">
+          <div>
+            <div class="name">{{ p.promotion or p.description or '' }}</div>
+            <div class="desc">{{ p.name or '' }}</div>
+            {% if p.promo_price and p.promo_price != p.original_price %}
+              <div class="price">
+                <span>{{ p.promo_price }}</span>
+                <span class="orig">{{ p.original_price or '' }}</span>
+              </div>
+            {% else %}
+              <div class="price">
+                <span>{{ p.promo_price or p.original_price or '' }}</span>
+                {% if p.is_prime_only %}<span class="premium_subscription_only">Prime only</span>{% endif %}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+</div>

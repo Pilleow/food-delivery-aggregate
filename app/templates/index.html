@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <title>Glovo Promotions</title>
+    <link href="{{ url_for('static', path='styles.css') }}" rel="stylesheet"/>
+</head>
+<body>
+<header>
+    <div id="navbar">
+        <h1>Agregat Glowotwórczy</h1>
+        <input autocomplete="off" id="searchInput" placeholder="Szukaj… (np. italian)" type="search">
+        <div id="navbarApikey">
+            <span id="status"></span>
+            <div>
+                <label class="apikey">
+                    <svg aria-hidden="true" viewBox="0 0 16 16">
+                        <path clip-rule="evenodd"
+                              d="M16 5.5C16 8.53757 13.5376 11 10.5 11H7V13H5V15L4 16H0V12L5.16351 6.83649C5.0567 6.40863 5 5.96094 5 5.5C5 2.46243 7.46243 0 10.5 0C13.5376 0 16 2.46243 16 5.5ZM13 4C13 4.55228 12.5523 5 12 5C11.4477 5 11 4.55228 11 4C11 3.44772 11.4477 3 12 3C12.5523 3 13 3.44772 13 4Z"
+                              fill="currentColor" fill-rule="evenodd"/>
+                    </svg>
+                    <input id="apiKeyInput" placeholder="wpisz klucz" type="password"/>
+                </label>
+                <div class="subtitle" id="lastUpdate">
+                    {% if last_update %}Ostatnia aktualizacja: {{ last_update }}{% else %}Ostatnia aktualizacja: —{%
+                    endif %}
+                </div>
+            </div>
+            <button id="scrapeBtn">Przeglądnij</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="stores">
+        {% include "_stores.html" %}
+    </section>
+</main>
+
+<script src="{{ url_for('static', path='app.js') }}"></script>
+</body>
+</html>

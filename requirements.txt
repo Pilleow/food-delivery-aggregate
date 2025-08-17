@@ -1,0 +1,11 @@
+selenium-stealth
+python-dotenv
+fastapi>=0.111
+uvicorn[standard]>=0.30
+selenium>=4.22
+webdriver-manager>=4.0
+beautifulsoup4>=4.12
+lxml>=5.2
+sqlalchemy>=2.0
+pydantic>=2.7
+jinja2>=3.1.6
